@@ -1,0 +1,68 @@
+@import "../base/colors";
+@import "../base/fonts";
+
+.container-chat {    
+    position: relative;
+    display: grid;
+    width: 100%;
+    height: calc(100vh - 80px);
+    max-width: 800px;
+    margin: 40px auto;
+    .welcome-chat {
+        display: grid;
+        position: absolute;
+        width: fit-content;
+        height: fit-content;
+        padding: 2rem 4rem;
+        max-width: 580px;
+        background: white;
+        left: calc(50% - (250px + 8rem));
+        text-align: center;
+        border-radius: 2rem;
+        box-shadow: 0px 0px 8px rgba(0,0,0,.2);
+        top: calc(50% - 210px);
+        p{
+            font-size: 1.2rem;
+            color:$color-text;
+        }
+        h1{
+            color:$blue-dark;
+            font-size: 2.6rem;
+            font-weight: 500;
+        }
+    }
+    .content-input {
+        display: flex;
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        height: 60px;
+        gap: 0;
+        box-shadow: 0px 0px 6px rgba(0,0,0,.4);
+        input.input-chat {
+            display: block;
+            width: calc(100% - 80px);
+            margin: 0;
+            padding: 0;
+            border: none;
+            font-size: 1.3rem;
+            font-family: $Roboto;
+            padding:  0 20px;
+            color: $color-text;
+        }
+        button{
+            display: flex;
+            width: 80px;
+            border:none;
+            background-color: #ffd100;
+            color:$color-text;
+            font-family: $Roboto;
+            font-size: 1.2rem;
+            justify-content: center;
+            justify-items: center;
+            align-items: center;
+
+        }
+    }
+
+}

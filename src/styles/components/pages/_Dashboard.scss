@@ -1,0 +1,60 @@
+@import "../base/colors";
+@import "../base/fonts";
+
+.container-dashboard{
+    padding: 1rem 1.5rem;
+    display: grid;
+    gap: .8rem;
+    .title-section{
+        margin:0;
+        margin-top: 10px;
+        font-size: 1.8rem;
+        font-weight: 500;
+        color: $blue-dark;
+        font-family: $Roboto;
+    }
+    .content-charts{
+        display: flex;
+        gap: 30px;
+        width: 100%;
+        height: auto;
+        .content-chart{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            align-items: center;
+            .container-chart{
+                width: 100%;
+                display: grid;
+                gap: .8rem;
+                h3{
+                    font-family: $Roboto;
+                    font-size: 1.2rem;
+                    font-weight: 500;
+                    color:$color-text;
+                }
+                &.table{
+                    gap:0.5rem;
+                    
+                    h3,p,table{
+                        margin: 0;
+                        font-family: $Roboto;
+                        color: $color-text;
+                    }
+                    h3,p{
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+    &.proyecciones{
+        .content-charts{
+            margin: 1rem auto;
+            padding: 1.5rem 1rem;
+            background-color: $white;
+            border-radius: .6rem;
+            box-shadow: 0px 0px 6px rgba(0,0,0,.2);
+        }
+    }
+}

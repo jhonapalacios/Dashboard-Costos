@@ -1,0 +1,55 @@
+@import "../base/colors";
+@import "../base/fonts";
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  .content-header{
+    display: grid;
+    margin: 0;
+    padding: 0;
+    .header-info{
+      display: grid;
+      gap: 15px;
+      padding: 1.5rem;
+      img{
+        width: 150px;
+      }
+      .title-spa{
+        font-size: 1.4rem;
+        color: $blue-dark;
+        font-weight: 500;
+        line-height: 1.6rem;
+        margin: 0;
+      }
+    }
+
+    .navigation-menu {
+      list-style: none;
+      padding: 0;
+      margin:0;
+      li {
+        margin: 0;
+        border-bottom: solid 1px $color-border;
+      }
+
+      a {
+        text-decoration: none;
+        color: $blue;
+        font-size: 1rem;
+        font-family:$Roboto;
+        padding:1rem 1.5rem;
+        display: block;
+        font-weight: 400;
+        transition: background-color 0.2s ease-in-out;
+
+        &:hover,
+        &.active {
+          background-color: $blue;
+          color: white;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
